@@ -1,4 +1,4 @@
-{% set version = "2.21.0.20261122" %}
+{% set version = "2.21.0.20261216" %}
 
 package:
   name: types-pygments
@@ -6,7 +6,7 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/t/types-pygments/types_pygments-{{ version }}.tar.gz
-    sha256: 05cf2c546f607c89a6ea93b939939a40fe8af277da9084b2d0774e4926002f84
+    sha256: 9c1a09f2f9258cc68d769e8b1f48eb234ec45ff7783d828a5efa68ff492ab4b1
   - url: https://raw.githubusercontent.com/python/typeshed/main/LICENSE
     sha256: 295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe
 
